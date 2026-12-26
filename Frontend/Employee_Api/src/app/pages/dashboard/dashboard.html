@@ -1,0 +1,26 @@
+
+<div class="dashboard">
+  <header class="topbar">
+    <h2>Employee Management System</h2>
+    <button class="logout-btn" (click)="logout()">Logout</button>
+  </header>
+
+  <main class="content">
+    <h1>Welcome to Dashboard!</h1>
+    <p>Manage your employees easily from one place.</p>
+
+    <div class="cards">
+      <a routerLink="/employees" class="card">
+        <span class="icon">👥</span>
+        <h3>Employee List</h3>
+        <p>View and manage employees.</p>
+      </a>
+
+      <a routerLink="/employees/create" class="card">
+        <span class="icon">➕</span>
+        <h3>Create Employee</h3>
+        <p>Add a new employee to the system.</p>
+      </a>
+    </div>
+  </main>
+</div>

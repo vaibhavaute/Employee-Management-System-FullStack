@@ -1,0 +1,102 @@
+
+:host {
+  display: block;
+  min-height: 100vh;
+  background: #f1f5f9;
+  font-family: Arial, sans-serif;
+  color: #1e293b;
+}
+
+.dashboard {
+  min-height: 100vh;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 5%;
+  background: #1e40af;
+  color: white;
+}
+
+.topbar h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.logout-btn {
+  padding: 10px 18px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #b91c1c;
+}
+
+.content {
+  max-width: 1000px;
+  margin: 55px auto;
+  padding: 0 20px;
+}
+
+.content h1 {
+  color: #1e40af;
+  margin-bottom: 10px;
+}
+
+.content > p {
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  display: block;
+  padding: 28px;
+  background: white;
+  color: #1e293b;
+  text-decoration: none;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(30, 64, 175, 0.12);
+}
+
+.icon {
+  font-size: 32px;
+}
+
+.card h3 {
+  color: #1d4ed8;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #64748b;
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .topbar h2 {
+    font-size: 17px;
+  }
+
+  .content {
+    margin-top: 35px;
+  }
+}

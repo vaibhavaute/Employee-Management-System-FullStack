@@ -1,0 +1,41 @@
+
+<div class="edit-page">
+  <h2>Edit Employee</h2>
+
+  <p *ngIf="isLoading">Loading employee details...</p>
+  <p *ngIf="message" class="message">{{ message }}</p>
+
+  <form
+    *ngIf="!isLoading && employee.id > 0"
+    (ngSubmit)="updateEmployee()">
+
+    <label for="name">Name</label>
+    <input
+      id="name"
+      name="name"
+      [(ngModel)]="employee.name"
+      required />
+
+    <label for="email">Email</label>
+    <input
+      id="email"
+      name="email"
+      type="email"
+      [(ngModel)]="employee.email"
+      required
+      email />
+
+    <label for="department">Department</label>
+    <input
+      id="department"
+      name="department"
+      [(ngModel)]="employee.department"
+      required />
+
+    <button type="submit" [disabled]="isSaving">
+      {{ isSaving ? 'Updating...' : 'Update Employee' }}
+    </button>
+
+    <a routerLink="/employees">Cancel</a>
+  </form>
+</div>

@@ -1,0 +1,58 @@
+
+<div class="page">
+  <header class="topbar">
+    <h2>Employee Management System</h2>
+    <a routerLink="/dashboard">Back to Dashboard</a>
+  </header>
+
+  <main class="content">
+    <div class="heading">
+      <h1>Employee List</h1>
+      <a class="add-btn" routerLink="/employees/create">
+        + Add Employee
+      </a>
+    </div>
+
+    <p *ngIf="isLoading">Loading employees...</p>
+    <p *ngIf="message">{{ message }}</p>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Department</th>
+             <th>Actions</th>
+          </tr>
+        </thead>
+
+       
+<tbody>
+  <tr *ngFor="let emp of employees">
+    <td>{{ emp.id }}</td>
+    <td>{{ emp.name }}</td>
+    <td>{{ emp.email }}</td>
+    <td>{{ emp.department }}</td>
+
+    <td class="actions">
+      <a
+        class="edit-btn"
+        [routerLink]="['/employees/edit', emp.id]">
+        Edit
+      </a>
+
+      <button
+        class="delete-btn"
+        (click)="deleteEmployee(emp.id)">
+        Delete
+      </button>
+    </td>
+  </tr>
+</tbody>
+
+      </table>
+    </div>
+  </main>
+</div>

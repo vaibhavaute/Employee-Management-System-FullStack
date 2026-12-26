@@ -1,0 +1,30 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET
+**/bin/
+**/obj/
+
+# Angular
+**/node_modules/
+**/dist/
+**/.angular/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local configuration
+**/appsettings.Development.json
+**/appsettings.*.json
+
+# OS files
+.DS_Store
+Thumbs.db

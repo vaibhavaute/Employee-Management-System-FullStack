@@ -1,0 +1,23 @@
+<div class="create-employee-container">
+  <h2>Create Employee</h2>
+
+  <div class="form-group">
+    <label>Name</label>
+    <input type="text" [(ngModel)]="newEmployee.name">
+  </div>
+
+  <div class="form-group">
+    <label>Email</label>
+    <input type="email" [(ngModel)]="newEmployee.email">
+  </div>
+
+  <div class="form-group">
+    <label>Department</label>
+    <input type="text" [(ngModel)]="newEmployee.department">
+  </div>
+
+  <div class="form-actions">
+    <button class="create-btn" type="submit">Create Employee</button>
+    <a routerLink="/employees" class="cancel-btn">Cancel</a>
+  </div>
+</div>
